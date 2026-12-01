@@ -1,0 +1,38 @@
+*{
+    margin:  0;
+    padding: 0;
+}
+body{font-family: 'Courier New', Courier, monospace;}
+header,footer{ /*a virgula faz com que o a formatacao entre chave seja aplicada ao header e o footer*/
+    padding: 2rem;
+
+    background-color: rgb(14, 71, 195);
+
+    text-align: center;
+}
+header a{color: white;}
+
+nav ol{
+    display: flex;
+
+    list-style-type: none;
+    justify-content: center;
+
+    gap: 1rem;
+}
+main{
+    margin:    2rem auto;
+    max-width: 70rem;
+    padding:   2rem;
+    background-color: white;
+}
+section{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+section div{
+    background-color: rgb(252, 239, 239);
+    padding: 1rem;
+    flex-grow: 0;
+}
