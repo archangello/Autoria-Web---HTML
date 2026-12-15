@@ -1,0 +1,30 @@
+*{
+    background-color: black;
+    color: white;
+}
+header{
+    background-color: darkslategrey;
+    display: flex;
+}
+
+main div{
+    
+}
+
+
+
+
+footer{
+    background-color: darkslategrey;
+    padding: 2rem;
+}
+footer p{
+    background-color: darkslategrey;
+}
+img{
+    border: 1rem solid white;
+    border-radius: 2px;
+
+    width:  8rem;
+    height: auto;
+}
