@@ -1,0 +1,106 @@
+*{
+    background-color: black;
+    color: white;
+
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+}
+img{
+    border: 1px solid white;
+    border-radius: 2px;
+    
+    width:  8rem;
+    height: auto;
+}
+/* formatacao - header */
+header{
+    background-color: darkslategrey;
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 2rem;
+}
+header nav{background-color: darkslategrey;}
+header ul {
+    background-color: darkslategrey;
+
+    display: flex;
+    margin:  0;
+    padding: 0;
+}
+header li{
+    list-style-type: none;
+
+    min-width:  8rem;
+    min-height: 2rem;
+
+    padding: 2rem;
+    margin:  1rem;
+
+    border: 1px solid black;
+    border-radius: 10px;
+}
+header a{
+    display: block;
+
+    width:  auto;
+    height: auto;
+}
+
+/* --- */
+/* formatacao - main */
+
+main{
+    padding: 2rem;
+    padding-left:  10%;
+    padding-right: 10%;
+
+    text-align: center;
+}
+#endfield_desc{
+    padding: 2rem;
+}
+#operator_cards{ /* semantica : cartas de descricao do operador (personagem em Endfield)*/
+    display: flex;
+    width: 80%;
+}
+main div{
+    padding: 2rem;
+    margin:  1rem;
+
+    /* ja que ja usei 20% da tela, tenho que usar 80% como meu limite */
+    min-width: 25%; /* posso colocar ate 4 cards dentro de uma linha*/
+    background-color: darkslategray;
+    /* talvez fosse mais facil fazer com grid */
+
+    border-radius: 5px;
+}
+main div p{
+    margin:  0.5rem;
+    padding: 0.5rem;
+
+    text-align: justify;
+
+    border-radius: 5px;
+}
+main div h3{
+    color: rgb(101, 113, 54);
+    border-radius: 5px;
+}
+main div img{
+    border: 1px solid rgb(248, 245, 46); 
+    /* esse amarelo e o oficial usado na paleta de cores do jogowww */
+}
+
+/* --- */
+/* formatacao - footer */
+/* mesma formatacao que em nopage_style.css */
+footer{
+    background-color: darkslategrey;
+    padding: 2rem;
+}
+footer p{
+    background-color: darkslategrey;
+}
+/* --- */

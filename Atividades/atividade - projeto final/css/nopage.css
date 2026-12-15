@@ -1,0 +1,22 @@
+body{
+    margin: 4rem;
+
+    background-color: black;
+    color: white;
+
+    font-family: 'Courier New', Courier, monospace;
+}
+main p{
+    color: black;
+    text-align: left;
+}
+footer{
+    margin: 2rem;
+}
+img{
+    border: 1rem solid white;
+    border-radius: 2px;
+
+    width:  8rem;
+    height: auto;
+}
